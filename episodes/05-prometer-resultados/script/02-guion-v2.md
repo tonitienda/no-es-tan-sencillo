@@ -5,6 +5,7 @@
 **Qué cambia respecto a la v1:**
 - **Atlanta pasa a [P]** (comunicado del gobernador de Georgia, 5/7/2011): 44 de las 56 escuelas examinadas, 178 profesores y directores, 82 lo confesaron. Las condenas de 2015 siguen en [S].
 - **Efecto test pasa a [P]** (Roediger y Karpicke, 2006, experimento 2): entra con cifras. Ayuda al argumento: a los cinco minutos gana releer; a la semana, examinarse. Medir pronto engaña.
+- **Apertura, «no los controla» (petición del autor, 29 de noviembre):** la v1 decía que quien promete un resultado no lo controla. Falso para lo que se fija por ley (topes, salario mínimo) y el espectador lo vería enseguida. Ahora: algunos números se pueden escribir en una ley, pero escribirlos es otra acción, con más efectos que el buscado. Es lo que desarrollan las secciones 5 a 7.
 - **Apertura (petición del autor, 29 de noviembre):** un párrafo nuevo en la sección 1. Quien hace la acción espera un resultado, pero no sabe cuánto ni cuándo: la relación entre acciones y resultados es difícil de conectar.
 - **Redacción corregida** donde la v1 pedía comprobarla: urgencias es un documento de trabajo; el coste neto de la excepción ibérica es solo para los primeros cien días; Hall y Kahan habla de peso recuperado, no de personas.
 - **Sin ⚠ en la narración, para poder grabar:** las condenas de Atlanta (sin verificar) salen; el SMI frente a la mediana de España (F7k, sin verificar) se sustituye por una frase que no necesita la cifra.
@@ -37,7 +38,9 @@
 
 **PANTALLA:** las notas se convierten en otras: «El alquiler no subirá». «Nadie cobrará menos de X». «Bajaremos el paro al Y%». «Crearemos Z empleos».
 
-> En política se promete casi siempre lo primero. Bajaremos el paro. El alquiler no subirá. Crearemos tantos empleos. Son resultados. Y quien los promete no los controla directamente.
+> En política se promete casi siempre lo primero. Bajaremos el paro. El alquiler no subirá. Nadie cobrará menos de tanto. Son resultados.
+>
+> Algunos se pueden escribir en una ley: un tope al alquiler, un salario mínimo. Pero escribir el número en una ley también es una acción. Y, como cualquier acción, tiene más efectos que el que se buscaba.
 >
 > No es mala fe: un resultado se entiende, se ve y se recuerda. Una acción suena a letra pequeña. Pero cuando lo que se promete es el número, pasa algo curioso.
 

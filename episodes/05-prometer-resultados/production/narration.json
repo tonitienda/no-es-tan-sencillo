@@ -1,13 +1,13 @@
 {
   "script": "episodes/05-prometer-resultados/script/02-guion-v2.md",
-  "scriptSha256": "0298d20350592fa31fdc88407245ec28aad4a455996c491368da5f1395b5253c",
+  "scriptSha256": "a677b36cc7d75dea9af354fea2f18dd0684832ff469f72d505e6ef9908bc4840",
   "sections": [
     {
       "n": 1,
       "title": "Dos promesas",
       "plannedAt": "0:00",
       "sources": [],
-      "lines": 5
+      "lines": 6
     },
     {
       "n": 2,
@@ -250,12 +250,20 @@
       "id": "s1-04",
       "section": 1,
       "screen": "s1-p2",
-      "text": "En política se promete casi siempre lo primero. Bajaremos el paro. El alquiler no subirá. Crearemos tantos empleos. Son resultados. Y quien los promete no los controla directamente.",
+      "text": "En política se promete casi siempre lo primero. Bajaremos el paro. El alquiler no subirá. Nadie cobrará menos de tanto. Son resultados.",
       "placeholders": [],
-      "spoken": "En política se promete casi siempre lo primero. Bajaremos el paro. El alquiler no subirá. Crearemos tantos empleos. Son resultados. Y quien los promete no los controla directamente."
+      "spoken": "En política se promete casi siempre lo primero. Bajaremos el paro. El alquiler no subirá. Nadie cobrará menos de tanto. Son resultados."
     },
     {
       "id": "s1-05",
+      "section": 1,
+      "screen": "s1-p2",
+      "text": "Algunos se pueden escribir en una ley: un tope al alquiler, un salario mínimo. Pero escribir el número en una ley también es una acción. Y, como cualquier acción, tiene más efectos que el que se buscaba.",
+      "placeholders": [],
+      "spoken": "Algunos se pueden escribir en una ley: un tope al alquiler, un salario mínimo. Pero escribir el número en una ley también es una acción. Y, como cualquier acción, tiene más efectos que el que se buscaba."
+    },
+    {
+      "id": "s1-06",
       "section": 1,
       "screen": "s1-p2",
       "text": "No es mala fe: un resultado se entiende, se ve y se recuerda. Una acción suena a letra pequeña. Pero cuando lo que se promete es el número, pasa algo curioso.",

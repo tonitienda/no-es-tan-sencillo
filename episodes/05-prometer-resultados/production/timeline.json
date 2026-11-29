@@ -82,7 +82,8 @@
       "visual": "notas",
       "lines": [
         "s1-04",
-        "s1-05"
+        "s1-05",
+        "s1-06"
       ],
       "props": {
         "kicker": "Promesas de política, en genérico",
@@ -99,14 +100,24 @@
             "cue": "alquiler"
           },
           {
-            "text": "«Crearemos Z empleos»",
-            "kind": "result",
-            "cue": "empleos"
-          },
-          {
             "text": "«Nadie cobrará menos de X»",
             "kind": "result",
-            "cue": "empleos"
+            "cue": "cobrara"
+          },
+          {
+            "text": "«Crearemos Z empleos»",
+            "kind": "result",
+            "cue": "cobrara"
+          }
+        ],
+        "ask": [
+          {
+            "text": "Escribir el número en una ley también es una acción.",
+            "cue": "ley"
+          },
+          {
+            "text": "Y tiene más efectos que el que se buscaba.",
+            "cue": "efectos"
           }
         ]
       },
@@ -114,7 +125,9 @@
       "cues": {
         "paro": "Bajaremos el paro",
         "alquiler": "El alquiler no subirá",
-        "empleos": "tantos empleos"
+        "cobrara": "Nadie cobrará",
+        "ley": "también es una acción",
+        "efectos": "más efectos"
       },
       "sourceLabel": false
     },
