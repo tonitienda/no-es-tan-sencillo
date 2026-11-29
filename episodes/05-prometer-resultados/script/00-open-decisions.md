@@ -1,7 +1,7 @@
 # Episodio 05: decisiones y preguntas abiertas
 
 **Última conversación:** 26 de noviembre de 2026.
-**Estado:** [guion v1](01-guion-v1.md) escrito el 27 de noviembre, sin leer en voz alta. [Mapa de preguntas](../research/02-question-map.md) y [registro de fuentes](../research/01-source-ledger.md) con dos pasadas de verificación.
+**Estado (29 de noviembre):** [guion v2](02-guion-v2.md), sin leer en voz alta; Atlanta y efecto test pasan a [P]. Queda en ⚠ el SMI frente a la mediana de España (con frase alternativa) y las condenas de Atlanta. v1: [01-guion-v1.md](01-guion-v1.md). [Mapa de preguntas](../research/02-question-map.md) y [registro de fuentes](../research/01-source-ledger.md) con dos pasadas de verificación.
 
 ## Encargo de la primera conversación
 - Tema: promesas (políticas y no políticas) sobre resultados; cómo se confunden efectos y causas; cómo intentar controlar los efectos causa más efectos; por qué puede ser mejor promover las causas.
