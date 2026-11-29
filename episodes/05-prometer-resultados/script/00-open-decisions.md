@@ -38,7 +38,7 @@
 13. **Título: «¿Se puede bajar la fiebre por ley? Precios, salarios y promesas».** El gancho va primero; «precios, salarios y promesas» añade términos de búsqueda sin encerrar el tema en los precios.
 
 ## Decisiones pendientes para el autor
-1. **Título.** Al autor le gusta «¿Se puede bajar la fiebre por ley?», pero duda de que se busque. Opciones para añadir un término de búsqueda sin perder el gancho:
+1. **Título (resuelto el 29 de noviembre, ver punto 13).** Al autor le gusta «¿Se puede bajar la fiebre por ley?», pero duda de que se busque. Opciones para añadir un término de búsqueda sin perder el gancho:
    - «Control de precios: ¿se puede bajar la fiebre por ley?»
    - «¿Se puede bajar la fiebre por ley? Precios, salarios y promesas»
    - Título solo con el gancho; los términos de búsqueda (control de precios, salario mínimo, topes al alquiler, ley de Goodhart) van en la descripción y en los capítulos.
