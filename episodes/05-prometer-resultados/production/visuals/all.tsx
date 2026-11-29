@@ -34,8 +34,8 @@ export const notas: Visual = function* (view, ctx) {
     {(p.swap?.notes ?? []).map((n, i) => <Node ref={second[i]} opacity={0}>
       <Note x={pos2(i)[0]} y={pos2(i)[1]} rotation={i % 2 ? 1.2 : -1.2} text={n.text} kind={n.kind} label={n.label} width={430}/></Node>)}
     {(p.ask ?? []).map((a, i) => <Node ref={asks[i]} opacity={0}>
-      <Rect x={640} y={(p.scale ? 470 : 560) + i * 64} width={1040} height={54} radius={27} fill={brand.panelDeep} stroke={brand.edge} lineWidth={1.5}/>
-      <Body x={640} y={(p.scale ? 470 : 560) + i * 64} anchor={[0, 0]} text={a.text} size={26}/>
+      <Rect x={640} y={(p.scale ? 400 : 560) + i * 64} width={1040} height={54} radius={27} fill={brand.panelDeep} stroke={brand.edge} lineWidth={1.5}/>
+      <Body x={640} y={(p.scale ? 400 : 560) + i * 64} anchor={[0, 0]} text={a.text} size={26}/>
     </Node>)}
   </Frame>);
   if (p.scale) yield* appear(scale(), 0.5);

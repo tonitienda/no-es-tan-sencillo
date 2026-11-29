@@ -45,7 +45,8 @@
       "visual": "notas",
       "lines": [
         "s1-01",
-        "s1-02"
+        "s1-02",
+        "s1-03"
       ],
       "props": {
         "scale": true,
@@ -60,12 +61,19 @@
             "kind": "action",
             "cue": "picar"
           }
+        ],
+        "ask": [
+          {
+            "text": "¿5, 10 o 15 kilos? ¿Y cuándo?",
+            "cue": "cuanto"
+          }
         ]
       },
       "sources": [],
       "cues": {
         "kilos": "bajar diez kilos",
-        "picar": "dejar de picar"
+        "picar": "dejar de picar",
+        "cuanto": "cinco kilos"
       },
       "sourceLabel": false
     },
@@ -73,8 +81,8 @@
       "id": "s1-p2",
       "visual": "notas",
       "lines": [
-        "s1-03",
-        "s1-04"
+        "s1-04",
+        "s1-05"
       ],
       "props": {
         "kicker": "Promesas de política, en genérico",

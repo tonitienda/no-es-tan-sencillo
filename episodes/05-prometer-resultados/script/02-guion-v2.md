@@ -5,6 +5,7 @@
 **Qué cambia respecto a la v1:**
 - **Atlanta pasa a [P]** (comunicado del gobernador de Georgia, 5/7/2011): 44 de las 56 escuelas examinadas, 178 profesores y directores, 82 lo confesaron. Las condenas de 2015 siguen en [S].
 - **Efecto test pasa a [P]** (Roediger y Karpicke, 2006, experimento 2): entra con cifras. Ayuda al argumento: a los cinco minutos gana releer; a la semana, examinarse. Medir pronto engaña.
+- **Apertura (petición del autor, 29 de noviembre):** un párrafo nuevo en la sección 1. Quien hace la acción espera un resultado, pero no sabe cuánto ni cuándo: la relación entre acciones y resultados es difícil de conectar.
 - **Redacción corregida** donde la v1 pedía comprobarla: urgencias es un documento de trabajo; el coste neto de la excepción ibérica es solo para los primeros cien días; Hall y Kahan habla de peso recuperado, no de personas.
 - **Sin ⚠ en la narración, para poder grabar:** las condenas de Atlanta (sin verificar) salen; el SMI frente a la mediana de España (F7k, sin verificar) se sustituye por una frase que no necesita la cifra.
 
@@ -31,6 +32,8 @@
 > Dos promesas de año nuevo. «Voy a bajar diez kilos». Y «voy a dejar de picar entre horas y a caminar una hora al día».
 >
 > Parecen la misma promesa. No lo son. La segunda depende de ti: puedes cumplirla mañana. La primera depende de tu cuerpo, de tu metabolismo, de lo que retienes ese día. La segunda es una acción. La primera es un resultado.
+>
+> Claro que quien camina y deja de picar espera adelgazar. Pero no sabe si bajará cinco kilos, diez o quince, ni cuándo. Las acciones se hacen pensando en un resultado. Lo difícil es saber cuánto resultado sale de cada acción.
 
 **PANTALLA:** las notas se convierten en otras: «El alquiler no subirá». «Nadie cobrará menos de X». «Bajaremos el paro al Y%». «Crearemos Z empleos».
 

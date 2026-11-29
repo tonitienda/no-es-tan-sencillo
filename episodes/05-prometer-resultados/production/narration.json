@@ -1,13 +1,13 @@
 {
   "script": "episodes/05-prometer-resultados/script/02-guion-v2.md",
-  "scriptSha256": "37c51e8f1b988b816e63b1710e78994202fcb2488c578d178dc45a25bf441272",
+  "scriptSha256": "0298d20350592fa31fdc88407245ec28aad4a455996c491368da5f1395b5253c",
   "sections": [
     {
       "n": 1,
       "title": "Dos promesas",
       "plannedAt": "0:00",
       "sources": [],
-      "lines": 4
+      "lines": 5
     },
     {
       "n": 2,
@@ -241,13 +241,21 @@
     {
       "id": "s1-03",
       "section": 1,
+      "screen": "s1-p1",
+      "text": "Claro que quien camina y deja de picar espera adelgazar. Pero no sabe si bajará cinco kilos, diez o quince, ni cuándo. Las acciones se hacen pensando en un resultado. Lo difícil es saber cuánto resultado sale de cada acción.",
+      "placeholders": [],
+      "spoken": "Claro que quien camina y deja de picar espera adelgazar. Pero no sabe si bajará cinco kilos, diez o quince, ni cuándo. Las acciones se hacen pensando en un resultado. Lo difícil es saber cuánto resultado sale de cada acción."
+    },
+    {
+      "id": "s1-04",
+      "section": 1,
       "screen": "s1-p2",
       "text": "En política se promete casi siempre lo primero. Bajaremos el paro. El alquiler no subirá. Crearemos tantos empleos. Son resultados. Y quien los promete no los controla directamente.",
       "placeholders": [],
       "spoken": "En política se promete casi siempre lo primero. Bajaremos el paro. El alquiler no subirá. Crearemos tantos empleos. Son resultados. Y quien los promete no los controla directamente."
     },
     {
-      "id": "s1-04",
+      "id": "s1-05",
       "section": 1,
       "screen": "s1-p2",
       "text": "No es mala fe: un resultado se entiende, se ve y se recuerda. Una acción suena a letra pequeña. Pero cuando lo que se promete es el número, pasa algo curioso.",
