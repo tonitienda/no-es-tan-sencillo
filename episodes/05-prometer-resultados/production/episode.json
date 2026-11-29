@@ -91,5 +91,17 @@
     "language": "español (España)",
     "category": "Educación",
     "ledgerUrl": null
+  },
+  "voice": {
+    "modelId": "eleven_v4",
+    "narrator": {
+      "name": "narrador v4",
+      "voiceSettings": {
+        "stability": 0.35,
+        "similarityBoost": 0.75,
+        "useSpeakerBoost": true,
+        "speed": 1
+      }
+    }
   }
 }
