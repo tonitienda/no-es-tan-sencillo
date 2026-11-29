@@ -1,6 +1,6 @@
 {
   "script": "episodes/05-prometer-resultados/script/02-guion-v2.md",
-  "scriptSha256": "a677b36cc7d75dea9af354fea2f18dd0684832ff469f72d505e6ef9908bc4840",
+  "scriptSha256": "48e8812adad1a37ee35a0e5e055a8dfbeded1ac8f1305545f23a98ac63b8b66e",
   "sections": [
     {
       "n": 1,
@@ -402,9 +402,9 @@
       "id": "s5-04",
       "section": 5,
       "screen": "s5-p2",
-      "text": "Fijar un precio por ley es una acción, y sí está en manos de quien gobierna. Lo que no está en sus manos es cómo responden todos los demás.",
+      "text": "Fijar un precio por ley es una acción, y sí está en manos de quien gobierna. Lo que no está en sus manos es cómo responden todos los demás. Por eso fijar el número no es lo mismo que conseguir lo que se buscaba: el número se cumple, y el problema puede moverse a otro sitio.",
       "placeholders": [],
-      "spoken": "Fijar un precio por ley es una acción, y sí está en manos de quien gobierna. Lo que no está en sus manos es cómo responden todos los demás."
+      "spoken": "Fijar un precio por ley es una acción, y sí está en manos de quien gobierna. Lo que no está en sus manos es cómo responden todos los demás. Por eso fijar el número no es lo mismo que conseguir lo que se buscaba: el número se cumple, y el problema puede moverse a otro sitio."
     },
     {
       "id": "s6-01",
@@ -442,9 +442,9 @@
       "id": "s7-01",
       "section": 7,
       "screen": "s7-p1",
-      "text": "Segundo ejemplo: el salario mínimo. En 2019 subió en España un 22%, de 736 a 900 euros al mes. Quien conservó su empleo cobró claramente más.",
+      "text": "Segundo ejemplo: el salario mínimo. En 2019 subió en España un 22%, de 736 a 900 euros al mes. Quien conservó su empleo cobró claramente más. La ley consiguió justo el número que fijaba. La pregunta es qué más movió.",
       "placeholders": [],
-      "spoken": "Segundo ejemplo: el salario mínimo. En 2019 subió en España un 22%, de 736 a 900 euros al mes. Quien conservó su empleo cobró claramente más."
+      "spoken": "Segundo ejemplo: el salario mínimo. En 2019 subió en España un 22%, de 736 a 900 euros al mes. Quien conservó su empleo cobró claramente más. La ley consiguió justo el número que fijaba. La pregunta es qué más movió."
     },
     {
       "id": "s7-02",
@@ -530,9 +530,9 @@
       "id": "s10-03",
       "section": 10,
       "screen": "s10-p1",
-      "text": "La próxima vez que oigas una promesa, pregúntate dos cosas: ¿esto depende de quien lo promete? Y si no, ¿qué va a hacer para conseguirlo?",
+      "text": "La próxima vez que oigas una promesa, pregúntate dos cosas: ¿qué va a hacer exactamente para conseguirlo? Y eso que va a hacer, aunque sea escribir el número en una ley, ¿qué más va a mover?",
       "placeholders": [],
-      "spoken": "La próxima vez que oigas una promesa, pregúntate dos cosas: ¿esto depende de quien lo promete? Y si no, ¿qué va a hacer para conseguirlo?"
+      "spoken": "La próxima vez que oigas una promesa, pregúntate dos cosas: ¿qué va a hacer exactamente para conseguirlo? Y eso que va a hacer, aunque sea escribir el número en una ley, ¿qué más va a mover?"
     }
   ]
 }

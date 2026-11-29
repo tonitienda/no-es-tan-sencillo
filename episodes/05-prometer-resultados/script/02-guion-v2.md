@@ -5,6 +5,7 @@
 **Qué cambia respecto a la v1:**
 - **Atlanta pasa a [P]** (comunicado del gobernador de Georgia, 5/7/2011): 44 de las 56 escuelas examinadas, 178 profesores y directores, 82 lo confesaron. Las condenas de 2015 siguen en [S].
 - **Efecto test pasa a [P]** (Roediger y Karpicke, 2006, experimento 2): entra con cifras. Ayuda al argumento: a los cinco minutos gana releer; a la semana, examinarse. Medir pronto engaña.
+- **Repaso de toda la narración con la tesis del autor (29 de noviembre):** fijar un resultado por ley es otra acción, con efectos no buscados. Cambian: la tesis de arriba; el final de la sección 5 («fijar el número no es lo mismo que conseguir lo que se buscaba»); la sección 7 («la ley consiguió justo el número que fijaba; la pregunta es qué más movió»), y las dos preguntas del cierre, que ya no preguntan si el resultado depende de quien promete (con una ley, a veces sí).
 - **Apertura, «no los controla» (petición del autor, 29 de noviembre):** la v1 decía que quien promete un resultado no lo controla. Falso para lo que se fija por ley (topes, salario mínimo) y el espectador lo vería enseguida. Ahora: algunos números se pueden escribir en una ley, pero escribirlos es otra acción, con más efectos que el buscado. Es lo que desarrollan las secciones 5 a 7.
 - **Apertura (petición del autor, 29 de noviembre):** un párrafo nuevo en la sección 1. Quien hace la acción espera un resultado, pero no sabe cuánto ni cuándo: la relación entre acciones y resultados es difícil de conectar.
 - **Redacción corregida** donde la v1 pedía comprobarla: urgencias es un documento de trabajo; el coste neto de la excepción ibérica es solo para los primeros cien días; Hall y Kahan habla de peso recuperado, no de personas.
@@ -12,13 +13,13 @@
 
  Las cifras salen del [registro de fuentes](../research/01-source-ledger.md); las que siguen en [S] llevan **⚠** y no se graban sin comprobar.
 
-**De qué va (y de qué no).** El vídeo trata de **qué se promete**: resultados que no están directamente en la mano de quien promete (el peso, la nota, el precio del alquiler, el empleo) frente a acciones que sí lo están y que se espera que causen esos resultados. El alquiler y el salario mínimo son dos ejemplos entre varios, no el tema: ocupan lo mismo que el peso o el examen.
+**De qué va (y de qué no).** El vídeo trata de **qué se promete**: resultados (el peso, la nota, el precio del alquiler, el empleo) frente a acciones que se espera que los causen. Algunos resultados se pueden fijar por ley, pero fijarlos también es una acción, con efectos que no se buscaban. El alquiler y el salario mínimo son dos ejemplos entre varios, no el tema: ocupan lo mismo que el peso o el examen.
 
 **Cómo leerlo:** igual que en otros guiones. Las citas son narración, **PANTALLA** es lo que se ve, *Fuentes* remite al registro.
 
 **Pregunta que abre:** si alguien te promete un resultado, ¿qué te está prometiendo de verdad?
 
-**Tesis (hipótesis, no conclusión):** prometer un resultado es prometer algo que no controlas del todo. Lo que sí controlas son las acciones. Cuando se fuerza el resultado sin cambiar lo que lo produce, el número se mueve y el problema se escapa por otro sitio. Pero a veces forzar el número funciona, y el vídeo enseña cuándo.
+**Tesis (hipótesis, no conclusión; formulación del autor, 29 de noviembre):** se puede intentar controlar el resultado directamente, por ejemplo fijándolo por ley. Pero eso también es una acción, y toda acción tiene efectos, algunos no deseados. Por eso intentar controlar el resultado final suele no funcionar: el número se cumple y el problema se escapa por otro sitio. Pero a veces forzar el número funciona, y el vídeo enseña cuándo.
 
 **Duración estimada:** unas 1.600 palabras de narración, cerca de 10 minutos y 40 segundos a 150 palabras por minuto. Recortes previstos al final.
 
@@ -120,7 +121,7 @@
 
 > Pero casi nunca es tan burdo. Lo normal no es falsear el número, sino fijarlo: el precio máximo de algo, el salario mínimo. Y aquí está el problema. Un precio no es solo un termómetro que mide la escasez. También es un termostato: decide cuánto se ofrece, a quién se contrata, qué se construye. Si lo fijas, la gente reacciona.
 >
-> Fijar un precio por ley es una acción, y sí está en manos de quien gobierna. Lo que no está en sus manos es cómo responden todos los demás.
+> Fijar un precio por ley es una acción, y sí está en manos de quien gobierna. Lo que no está en sus manos es cómo responden todos los demás. Por eso fijar el número no es lo mismo que conseguir lo que se buscaba: el número se cumple, y el problema puede moverse a otro sitio.
 
 **Nota:** los médicos a veces sí bajan la fiebre directamente, cuando es peligrosa, aunque no curen la infección. Si hay tiempo, frase puente hacia la sección 8: en una emergencia, fijar el número puede ser lo sensato.
 
@@ -146,7 +147,7 @@
 
 **PANTALLA:** una barra que salta de 735,90 € a 900 €. Rótulo: «SMI, 2018 → 2019, +22,3%».
 
-> Segundo ejemplo: el salario mínimo. En 2019 subió en España un 22%, de 736 a 900 euros al mes. Quien conservó su empleo cobró claramente más.
+> Segundo ejemplo: el salario mínimo. En 2019 subió en España un 22%, de 736 a 900 euros al mes. Quien conservó su empleo cobró claramente más. La ley consiguió justo el número que fijaba. La pregunta es qué más movió.
 >
 > ¿Y el empleo? Casi todas las evaluaciones encuentran que creció algo menos entre los trabajadores afectados. Cuánto, depende de quién mida y cómo. La AIReF estima entre 40.000 y 65.000 afiliados menos. La OCDE, unos 7.400 empleos, y unos 10.000 más de forma indirecta. El Banco de España da un máximo de entre 6 y 11 puntos menos de crecimiento del empleo de los afectados. No son cifras comparables: miden cosas distintas.
 
@@ -198,7 +199,7 @@
 >
 > La báscula no adelgaza. Sirve para saber si lo que haces funciona.
 >
-> La próxima vez que oigas una promesa, pregúntate dos cosas: ¿esto depende de quien lo promete? Y si no, ¿qué va a hacer para conseguirlo?
+> La próxima vez que oigas una promesa, pregúntate dos cosas: ¿qué va a hacer exactamente para conseguirlo? Y eso que va a hacer, aunque sea escribir el número en una ley, ¿qué más va a mover?
 
 **Nota:** el cierre tiene que servir para cualquier promesa, de cualquier lado.
 

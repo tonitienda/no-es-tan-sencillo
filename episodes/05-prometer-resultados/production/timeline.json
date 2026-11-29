@@ -998,12 +998,12 @@
           "cue": "proxima",
           "notes": [
             {
-              "text": "¿Esto depende de quien lo promete?",
+              "text": "¿Qué va a hacer exactamente para conseguirlo?",
               "label": "PREGUNTA 1",
               "cue": "depende"
             },
             {
-              "text": "Y si no, ¿qué va a hacer para conseguirlo?",
+              "text": "Y eso, aunque sea una ley, ¿qué más va a mover?",
               "label": "PREGUNTA 2",
               "cue": "conseguirlo"
             }
@@ -1017,8 +1017,8 @@
         "medir": "se va a medir",
         "llega": "si no llega",
         "proxima": "La próxima vez",
-        "depende": "esto depende",
-        "conseguirlo": "qué va a hacer"
+        "depende": "qué va a hacer exactamente",
+        "conseguirlo": "qué más va a mover"
       },
       "sourceLabel": false
     },
@@ -1029,7 +1029,7 @@
       "transition": 0,
       "props": {
         "title": "Gracias por mirar hasta el final.",
-        "question": "¿Esto depende de quien lo promete?\nY si no, ¿qué va a hacer para conseguirlo?",
+        "question": "¿Qué va a hacer exactamente para conseguirlo?\nY eso, ¿qué más va a mover?",
         "prompt": "Fuentes y estudios en la descripción."
       }
     }
