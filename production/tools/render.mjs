@@ -29,7 +29,7 @@ export async function render(id, {draft = false, previewCheck = false, log = con
   try {
     await server.listen();
     const {port} = server.httpServer.address();
-    browser = await chromium.launch({headless: true});
+    browser = await chromium.launch({headless: true, executablePath: process.env.CHROMIUM_PATH || undefined});
     const page = await browser.newPage();
     const errors = [];
     // The editor's update check (registry.npmjs.org) fails offline; that is not a render problem.

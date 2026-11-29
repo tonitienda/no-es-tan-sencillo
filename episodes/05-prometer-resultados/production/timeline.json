@@ -1,0 +1,1016 @@
+{
+  "version": 1,
+  "fps": 60,
+  "resolution": {
+    "width": 3840,
+    "height": 2160
+  },
+  "defaults": {
+    "gap": 0.35,
+    "padBefore": 0.4,
+    "padAfter": 0.6,
+    "transition": 0.4
+  },
+  "beats": [
+    {
+      "id": "intro",
+      "visual": "intro",
+      "duration": 5,
+      "props": {
+        "kicker": "Prometer resultados",
+        "title": "¿Se puede bajar la fiebre por ley?",
+        "premise": "Prometer un número no es lo mismo que prometer lo que lo mueve.",
+        "facts": [
+          {
+            "label": "Casos",
+            "value": "Peso, examen, un banco, urgencias, alquiler, salario mínimo, la luz"
+          },
+          {
+            "label": "Cada caso",
+            "value": "Con el que lo complica al lado"
+          },
+          {
+            "label": "Partidos",
+            "value": "Ninguno"
+          },
+          {
+            "label": "Idea",
+            "value": "Hipótesis, no conclusión"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s1-p1",
+      "visual": "notas",
+      "lines": [
+        "s1-01",
+        "s1-02"
+      ],
+      "props": {
+        "scale": true,
+        "notes": [
+          {
+            "text": "«Voy a bajar 10 kilos»",
+            "kind": "result",
+            "cue": "kilos"
+          },
+          {
+            "text": "«Voy a dejar de picar entre horas y a caminar una hora al día»",
+            "kind": "action",
+            "cue": "picar"
+          }
+        ]
+      },
+      "sources": [],
+      "cues": {
+        "kilos": "bajar diez kilos",
+        "picar": "dejar de picar"
+      },
+      "sourceLabel": false
+    },
+    {
+      "id": "s1-p2",
+      "visual": "notas",
+      "lines": [
+        "s1-03",
+        "s1-04"
+      ],
+      "props": {
+        "kicker": "Promesas de política, en genérico",
+        "width": 430,
+        "notes": [
+          {
+            "text": "«Bajaremos el paro al Y%»",
+            "kind": "result",
+            "cue": "paro"
+          },
+          {
+            "text": "«El alquiler no subirá»",
+            "kind": "result",
+            "cue": "alquiler"
+          },
+          {
+            "text": "«Crearemos Z empleos»",
+            "kind": "result",
+            "cue": "empleos"
+          },
+          {
+            "text": "«Nadie cobrará menos de X»",
+            "kind": "result",
+            "cue": "empleos"
+          }
+        ]
+      },
+      "sources": [],
+      "cues": {
+        "paro": "Bajaremos el paro",
+        "alquiler": "El alquiler no subirá",
+        "empleos": "tantos empleos"
+      },
+      "sourceLabel": false
+    },
+    {
+      "id": "s1-p3",
+      "visual": "titulo",
+      "duration": 3.5,
+      "props": {},
+      "sources": []
+    },
+    {
+      "id": "s2-p1",
+      "visual": "cifras",
+      "lines": [
+        "s2-01",
+        "s2-02"
+      ],
+      "props": {
+        "kicker": "«Dar el peso» · deportes de combate",
+        "items": [
+          {
+            "value": "1997",
+            "label": "noviembre y diciembre",
+            "cue": "noviembre"
+          },
+          {
+            "value": "3",
+            "label": "luchadores universitarios muertos en EE. UU.",
+            "kind": "result",
+            "cue": "tres"
+          },
+          {
+            "value": "≈7 kg",
+            "label": "en 12 horas, con traje impermeable",
+            "cue": "siete"
+          }
+        ],
+        "note": "La báscula marcaba lo que tenía que marcar. El cuerpo, no.",
+        "noteCue": "bascula"
+      },
+      "sources": [
+        "F20"
+      ],
+      "cues": {
+        "noviembre": "Entre noviembre",
+        "tres": "tres luchadores",
+        "siete": "casi siete kilos",
+        "bascula": "La báscula marcaba"
+      },
+      "sourceLabel": "CDC, MMWR, 20 de febrero de 1998"
+    },
+    {
+      "id": "s2-p2",
+      "visual": "rebote",
+      "lines": [
+        "s2-03"
+      ],
+      "props": {},
+      "sources": [
+        "F20"
+      ],
+      "cues": {
+        "dos": "en dos años",
+        "cinco": "A los cinco"
+      },
+      "sourceLabel": "Hall y Kahan, 2018, revisión con datos de 29 estudios"
+    },
+    {
+      "id": "s2-p3",
+      "visual": "contraste",
+      "lines": [
+        "s2-04",
+        "s2-05"
+      ],
+      "props": {
+        "left": {
+          "title": "Pesarse, solo",
+          "kind": "dim",
+          "icon": "scale",
+          "lines": [
+            "Sin efecto claro en los ensayos."
+          ],
+          "cue": "sirve"
+        },
+        "right": {
+          "title": "Pesarse + cambiar hábitos",
+          "kind": "action",
+          "lines": [
+            "Ayuda a adelgazar.",
+            "La báscula dice si lo que haces funciona."
+          ],
+          "cue": "ensayos"
+        },
+        "verdict": {
+          "text": "El número sirve para comprobar. Lo que lo mueve son las acciones.",
+          "cue": "idea"
+        }
+      },
+      "sources": [
+        "F20"
+      ],
+      "cues": {
+        "sirve": "Sí sirve",
+        "ensayos": "En varios ensayos",
+        "idea": "Guárdate esta idea"
+      },
+      "sourceLabel": "Ensayos de autopesaje: Steinberg 2013, Madigan 2015"
+    },
+    {
+      "id": "s3-p1",
+      "visual": "notas",
+      "lines": [
+        "s3-01"
+      ],
+      "props": {
+        "notes": [
+          {
+            "text": "«Voy a sacar un 9»",
+            "kind": "result",
+            "cue": "nueve"
+          },
+          {
+            "text": "«Voy a estudiar una hora al día y hacer exámenes de otros años»",
+            "kind": "action",
+            "cue": "estudiar"
+          }
+        ],
+        "ask": [
+          {
+            "text": "Si cuenta la nota, aparece la chuleta.",
+            "cue": "chuleta"
+          }
+        ]
+      },
+      "sources": [
+        "F21"
+      ],
+      "cues": {
+        "nueve": "sacar un nueve",
+        "estudiar": "Voy a estudiar",
+        "chuleta": "aparece la chuleta"
+      },
+      "sourceLabel": false
+    },
+    {
+      "id": "s3-p2",
+      "visual": "cifras",
+      "lines": [
+        "s3-02"
+      ],
+      "props": {
+        "kicker": "Atlanta · pruebas de 2009",
+        "items": [
+          {
+            "value": "44 de 56",
+            "label": "escuelas examinadas, con trampas",
+            "kind": "result",
+            "cue": "escuelas"
+          },
+          {
+            "value": "178",
+            "label": "profesores y directores señalados",
+            "cue": "senalo"
+          },
+          {
+            "value": "82",
+            "label": "lo confesaron",
+            "cue": "confesaron"
+          }
+        ]
+      },
+      "sources": [
+        "F21"
+      ],
+      "cues": {
+        "escuelas": "encontró trampas",
+        "senalo": "Señaló",
+        "confesaron": "lo confesaron"
+      },
+      "sourceLabel": "Gobernador de Georgia, informe de la investigación, 5 de julio de 2011"
+    },
+    {
+      "id": "s3-p3",
+      "visual": "barras",
+      "lines": [
+        "s3-03",
+        "s3-04"
+      ],
+      "props": {
+        "title": "Cuánto recordaban del texto",
+        "max": 90,
+        "groups": [
+          {
+            "label": "A los 5 minutos",
+            "bars": [
+              {
+                "label": "releer ×4",
+                "value": 83,
+                "display": "83%",
+                "kind": "dim",
+                "cue": "cinco"
+              },
+              {
+                "label": "leer 1 + examinarse 3",
+                "value": 71,
+                "display": "71%",
+                "kind": "action",
+                "cue": "cinco"
+              }
+            ]
+          },
+          {
+            "label": "A la semana",
+            "bars": [
+              {
+                "label": "releer ×4",
+                "value": 40,
+                "display": "40%",
+                "kind": "dim",
+                "cue": "releyeron2"
+              },
+              {
+                "label": "leer 1 + examinarse 3",
+                "value": 61,
+                "display": "61%",
+                "kind": "action",
+                "cue": "semana"
+              }
+            ]
+          }
+        ],
+        "note": "Si se mide demasiado pronto, engaña.",
+        "noteCue": "pronto"
+      },
+      "sources": [
+        "F21"
+      ],
+      "cues": {
+        "cinco": "A los cinco minutos",
+        "semana": "A la semana",
+        "releyeron2": {
+          "phrase": "el 40%",
+          "edge": "start"
+        },
+        "pronto": "demasiado pronto"
+      },
+      "sourceLabel": "Roediger y Karpicke, 2006, Psychological Science, experimento 2"
+    },
+    {
+      "id": "s4-p1",
+      "visual": "cifras",
+      "lines": [
+        "s4-01",
+        "s4-02"
+      ],
+      "props": {
+        "kicker": "Ley de Goodhart, versión popular",
+        "title": "Cuando una medida se convierte en objetivo, deja de ser una buena medida.",
+        "items": [
+          {
+            "value": "185 M$",
+            "label": "multas a Wells Fargo, 2016",
+            "cue": "multa"
+          },
+          {
+            "value": "≈1,5 M",
+            "label": "cuentas quizá no pedidas",
+            "kind": "result",
+            "cue": "cuentas"
+          },
+          {
+            "value": "≈565.000",
+            "label": "tarjetas de crédito",
+            "kind": "result",
+            "cue": "tarjetas"
+          }
+        ],
+        "note": "El objetivo se cumplía. Los clientes no existían.",
+        "noteCue": "cumplia"
+      },
+      "sources": [
+        "F16",
+        "F14"
+      ],
+      "cues": {
+        "multa": "multaron",
+        "cuentas": "millón y medio",
+        "tarjetas": "tarjetas",
+        "cumplia": "El objetivo se cumplía"
+      },
+      "sourceLabel": "CFPB, 8 de septiembre de 2016; cifras del análisis del propio banco"
+    },
+    {
+      "id": "s4-p2",
+      "visual": "cifras",
+      "lines": [
+        "s4-03"
+      ],
+      "props": {
+        "kicker": "Urgencias de Inglaterra · objetivo de las cuatro horas",
+        "items": [
+          {
+            "value": "4:00",
+            "label": "casi todos los pacientes, en menos de cuatro horas",
+            "cue": "horas"
+          },
+          {
+            "value": "−19 min",
+            "label": "de espera",
+            "kind": "action",
+            "cue": "espera"
+          },
+          {
+            "value": "−14%",
+            "label": "mortalidad de esos pacientes",
+            "kind": "action",
+            "cue": "mortalidad"
+          }
+        ],
+        "note": "Hubo trampas en el límite. Y aun así…",
+        "noteCue": "trampas"
+      },
+      "sources": [
+        "F16",
+        "F14"
+      ],
+      "cues": {
+        "horas": "cuatro horas",
+        "trampas": "Hubo trampas",
+        "espera": "la espera bajó",
+        "mortalidad": "la mortalidad"
+      },
+      "sourceLabel": "Gruber, Hoe y Stoye, NBER w24445 (documento de trabajo)"
+    },
+    {
+      "id": "s4-p3",
+      "visual": "contraste",
+      "lines": [
+        "s4-04"
+      ],
+      "props": {
+        "left": {
+          "title": "Urgencias",
+          "kind": "action",
+          "lines": [
+            "Lo más fácil para cumplir:",
+            "atender antes."
+          ],
+          "cue": "urgencias"
+        },
+        "right": {
+          "title": "El banco",
+          "kind": "result",
+          "lines": [
+            "Lo más fácil para cumplir:",
+            "inventarse clientes."
+          ],
+          "cue": "banco"
+        },
+        "verdict": {
+          "text": "Un objetivo sobre un resultado funciona cuando el camino más barato para cumplirlo es el de verdad.",
+          "cue": "barato"
+        }
+      },
+      "sources": [
+        "F16",
+        "F14"
+      ],
+      "cues": {
+        "urgencias": "En urgencias",
+        "banco": "En el banco",
+        "barato": "más barato"
+      },
+      "sourceLabel": false
+    },
+    {
+      "id": "s5-p1",
+      "visual": "termometro",
+      "lines": [
+        "s5-01",
+        "s5-02"
+      ],
+      "props": {},
+      "sources": [
+        "F12"
+      ],
+      "cues": {
+        "argentina": "Argentina",
+        "oficial": "inflación oficial",
+        "internet": "en internet"
+      },
+      "sourceLabel": "Cavallo y Rigobon, NBER w22111, con datos de 2007-2011"
+    },
+    {
+      "id": "s5-p2",
+      "visual": "termostato",
+      "lines": [
+        "s5-03",
+        "s5-04"
+      ],
+      "props": {},
+      "sources": [
+        "F12"
+      ],
+      "cues": {
+        "termostato": "termostato",
+        "decide": "decide cuánto",
+        "accion": "Fijar un precio por ley",
+        "demas": "todos los demás"
+      },
+      "sourceLabel": false
+    },
+    {
+      "id": "s6-p1",
+      "visual": "edificio",
+      "lines": [
+        "s6-01",
+        "s6-02"
+      ],
+      "props": {},
+      "sources": [
+        "F4",
+        "F6"
+      ],
+      "cues": {
+        "funciono": "Funcionó",
+        "redujeron": "redujeron"
+      },
+      "sourceLabel": "Diamond, McQuade y Qian, 2019, American Economic Review"
+    },
+    {
+      "id": "s6-p2",
+      "visual": "cifras",
+      "lines": [
+        "s6-03",
+        "s6-04"
+      ],
+      "props": {
+        "kicker": "Cataluña · topes al alquiler",
+        "items": [
+          {
+            "value": "−4 a −6%",
+            "label": "alquiler con el tope de 2020, sin menos contratos (estudio revisado)",
+            "kind": "action",
+            "cue": "2020"
+          },
+          {
+            "value": "−13%",
+            "label": "contratos firmados con los topes desde 2024 (sin revisar)",
+            "kind": "result",
+            "cue": "2024"
+          },
+          {
+            "value": "¿?",
+            "label": "efecto en el precio desde 2024: depende de cómo se mida",
+            "kind": "dim",
+            "cue": "precio"
+          }
+        ],
+        "note": "Lo que mueve cuánta gente encuentra piso es cuántas viviendas hay. Y construir tarda años.",
+        "noteCue": "viviendas"
+      },
+      "sources": [
+        "F4",
+        "F6"
+      ],
+      "cues": {
+        "2020": "el tope de",
+        "2024": "Con los topes",
+        "precio": "un efecto en el precio",
+        "viviendas": "cuántas viviendas hay"
+      },
+      "sourceLabel": "Estudio revisado sobre la Ley 11/2020; Pérez García, arXiv, 2026 (sin revisar)"
+    },
+    {
+      "id": "s7-p1",
+      "visual": "barras",
+      "lines": [
+        "s7-01"
+      ],
+      "props": {
+        "title": "Salario mínimo en España, al mes, 14 pagas",
+        "max": 1000,
+        "groups": [
+          {
+            "label": "",
+            "bars": [
+              {
+                "label": "2018",
+                "value": 735.9,
+                "display": "735,90 €",
+                "kind": "dim"
+              },
+              {
+                "label": "2019",
+                "value": 900,
+                "display": "900 € (+22,3%)",
+                "kind": "result",
+                "cue": "novecientos"
+              }
+            ]
+          }
+        ],
+        "note": "Quien conservó su empleo cobró claramente más.",
+        "noteCue": "empleo"
+      },
+      "sources": [
+        "F7",
+        "F8",
+        "F9",
+        "F11",
+        "F18"
+      ],
+      "cues": {
+        "novecientos": "a 900 euros",
+        "empleo": "Quien conservó"
+      },
+      "sourceLabel": "BOE, reales decretos del SMI de 2018 y 2019"
+    },
+    {
+      "id": "s7-p1b",
+      "visual": "cifras",
+      "lines": [
+        "s7-02"
+      ],
+      "props": {
+        "kicker": "Evaluaciones de la subida de 2019 · no son comparables entre sí",
+        "items": [
+          {
+            "value": "40.000–65.000",
+            "label": "afiliados menos (AIReF)",
+            "cue": "afiliados",
+            "size": 48
+          },
+          {
+            "value": "≈7.400",
+            "label": "empleos, y ≈10.000 más indirectos (OCDE)",
+            "cue": "ocde",
+            "size": 48
+          },
+          {
+            "value": "6–11 pp",
+            "label": "menos crecimiento del empleo de los afectados, como máximo (Banco de España)",
+            "cue": "banco",
+            "size": 48
+          }
+        ]
+      },
+      "cues": {
+        "afiliados": "afiliados menos",
+        "ocde": "unos 7.400",
+        "banco": "El Banco de España"
+      },
+      "sourceLabel": "AIReF DT 9/25; OCDE WP 298; Banco de España DO 2113",
+      "sources": [
+        "F7",
+        "F8",
+        "F9",
+        "F11",
+        "F18"
+      ]
+    },
+    {
+      "id": "s7-p2",
+      "visual": "cifras",
+      "lines": [
+        "s7-03"
+      ],
+      "props": {
+        "kicker": "Alemania · salario mínimo desde 2015",
+        "items": [
+          {
+            "value": "hasta 17%",
+            "label": "de la subida de sueldos, por pasar a empresas más productivas",
+            "kind": "action",
+            "cue": "productivas"
+          },
+          {
+            "value": "≈140.000",
+            "label": "empleos menos según otro estudio, sobre todo minijobs",
+            "kind": "result",
+            "cue": "otro"
+          }
+        ],
+        "note": "Fijar el número movió también la causa.",
+        "noteCue": "causa"
+      },
+      "sources": [
+        "F7",
+        "F8",
+        "F9",
+        "F11",
+        "F18"
+      ],
+      "cues": {
+        "productivas": "empresas más productivas",
+        "causa": "movió también la causa",
+        "otro": "otro estudio"
+      },
+      "sourceLabel": "Dustmann y otros, 2022, QJE (resumen); Caliendo y otros, 2018"
+    },
+    {
+      "id": "s7-p3",
+      "visual": "dosis",
+      "lines": [
+        "s7-04"
+      ],
+      "props": {},
+      "sources": [
+        "F7",
+        "F8",
+        "F9",
+        "F11",
+        "F18"
+      ],
+      "cues": {
+        "dosis": "La dosis",
+        "encima": "Por encima"
+      },
+      "sourceLabel": "Cengiz, Dube, Lindner y Zipperer, 2019, QJE"
+    },
+    {
+      "id": "s7-p4",
+      "visual": "barras",
+      "lines": [
+        "s7-05"
+      ],
+      "props": {
+        "title": "Productividad por hora trabajada, 2025",
+        "max": 110,
+        "groups": [
+          {
+            "label": "",
+            "bars": [
+              {
+                "label": "zona euro",
+                "value": 100,
+                "display": "100",
+                "kind": "dim",
+                "cue": "zona"
+              },
+              {
+                "label": "España",
+                "value": 89,
+                "display": "89",
+                "kind": "result",
+                "cue": "zona"
+              }
+            ]
+          }
+        ],
+        "note": "Que llegue al sueldo depende también de cuánto pueden negociar los trabajadores.",
+        "noteCue": "negociar"
+      },
+      "sources": [
+        "F7",
+        "F8",
+        "F9",
+        "F11",
+        "F18"
+      ],
+      "cues": {
+        "zona": "zona euro",
+        "negociar": "negociar"
+      },
+      "sourceLabel": "Eurostat, tesem160 (2025 provisional); zona euro = 100"
+    },
+    {
+      "id": "s8-p1",
+      "visual": "cifras",
+      "lines": [
+        "s8-01"
+      ],
+      "props": {
+        "kicker": "Excepción ibérica · 2022-2023",
+        "items": [
+          {
+            "value": "tope",
+            "label": "al gas para producir electricidad",
+            "kind": "action",
+            "cue": "gas"
+          },
+          {
+            "value": "≈18%",
+            "label": "ahorro en la energía de la tarifa regulada, 2022 (CNMC)",
+            "kind": "action",
+            "cue": "ahorro"
+          },
+          {
+            "value": "coste neto",
+            "label": "en los primeros cien días, según un estudio crítico",
+            "kind": "result",
+            "cue": "critico",
+            "size": 54
+          }
+        ],
+        "note": "Dejó de usarse en febrero de 2023.",
+        "noteCue": "febrero"
+      },
+      "sources": [
+        "F5",
+        "F14"
+      ],
+      "cues": {
+        "gas": "precio del gas",
+        "ahorro": "un ahorro",
+        "critico": "estudio crítico",
+        "febrero": "febrero"
+      },
+      "sourceLabel": "CNMC; Robinson y otros (escenario principal, 100 primeros días)"
+    },
+    {
+      "id": "s8-p2",
+      "visual": "tabla",
+      "lines": [
+        "s8-02"
+      ],
+      "props": {
+        "cols": [
+          "¿El camino fácil es el de verdad?",
+          "¿Se fuerza poco?",
+          "¿Pocos al otro lado pueden dejar de ofrecer?"
+        ],
+        "rows": [
+          {
+            "name": "Urgencias, 4 horas",
+            "marks": [
+              "y",
+              "h",
+              "y"
+            ],
+            "cue": "urgencias"
+          },
+          {
+            "name": "Excepción ibérica",
+            "marks": [
+              "y",
+              "h",
+              "y"
+            ],
+            "cue": "luz"
+          },
+          {
+            "name": "Salario mínimo",
+            "marks": [
+              "h",
+              "h",
+              "h"
+            ],
+            "cue": "peor"
+          },
+          {
+            "name": "Topes al alquiler",
+            "marks": [
+              "h",
+              "h",
+              "n"
+            ],
+            "cue": "peor"
+          },
+          {
+            "name": "Wells Fargo",
+            "marks": [
+              "n",
+              "n",
+              "y"
+            ],
+            "cue": "peor"
+          }
+        ]
+      },
+      "sources": [
+        "F5",
+        "F14"
+      ],
+      "cues": {
+        "urgencias": "como en urgencias",
+        "luz": "como la luz",
+        "peor": "Funciona peor"
+      },
+      "sourceLabel": false
+    },
+    {
+      "id": "s9-p1",
+      "visual": "notas",
+      "lines": [
+        "s9-01"
+      ],
+      "props": {
+        "kicker": "También prometen resultados",
+        "width": 430,
+        "notes": [
+          {
+            "text": "«La bajada de impuestos se pagará sola»",
+            "kind": "result",
+            "cue": "impuestos"
+          },
+          {
+            "text": "«Déficit cero por ley»",
+            "kind": "result",
+            "cue": "deficit"
+          },
+          {
+            "text": "«Crearemos X empleos»",
+            "kind": "result",
+            "cue": "empleos"
+          }
+        ]
+      },
+      "sources": [],
+      "cues": {
+        "impuestos": "La bajada de impuestos",
+        "deficit": "un déficit",
+        "empleos": "Prometer empleos"
+      },
+      "sourceLabel": false
+    },
+    {
+      "id": "s9-p2",
+      "visual": "contador",
+      "lines": [
+        "s9-02"
+      ],
+      "props": {},
+      "sources": [],
+      "cues": {
+        "comprueba": "si se comprueba"
+      },
+      "sourceLabel": false
+    },
+    {
+      "id": "s10-p1",
+      "visual": "notas",
+      "lines": [
+        "s10-01",
+        "s10-02",
+        "s10-03"
+      ],
+      "props": {
+        "scale": true,
+        "notes": [
+          {
+            "text": "Qué se va a hacer",
+            "kind": "action",
+            "label": "1 · ACCIÓN",
+            "cue": "hacer"
+          },
+          {
+            "text": "Qué resultado se espera",
+            "kind": "result",
+            "label": "2 · RESULTADO",
+            "cue": "espera"
+          },
+          {
+            "text": "Cómo se va a medir",
+            "kind": "other",
+            "label": "3 · MEDIDA",
+            "cue": "medir"
+          },
+          {
+            "text": "Qué se cambiará si no llega",
+            "kind": "other",
+            "label": "4 · PLAN B",
+            "cue": "llega"
+          }
+        ],
+        "swap": {
+          "cue": "proxima",
+          "notes": [
+            {
+              "text": "¿Esto depende de quien lo promete?",
+              "label": "PREGUNTA 1",
+              "cue": "depende"
+            },
+            {
+              "text": "Y si no, ¿qué va a hacer para conseguirlo?",
+              "label": "PREGUNTA 2",
+              "cue": "conseguirlo"
+            }
+          ]
+        }
+      },
+      "sources": [],
+      "cues": {
+        "hacer": "qué se va a hacer",
+        "espera": "resultado se espera",
+        "medir": "se va a medir",
+        "llega": "si no llega",
+        "proxima": "La próxima vez",
+        "depende": "esto depende",
+        "conseguirlo": "qué va a hacer"
+      },
+      "sourceLabel": false
+    },
+    {
+      "id": "outro",
+      "visual": "outro",
+      "minDuration": 20,
+      "transition": 0,
+      "props": {
+        "title": "Gracias por mirar hasta el final.",
+        "question": "¿Esto depende de quien lo promete?\nY si no, ¿qué va a hacer para conseguirlo?",
+        "prompt": "Fuentes y estudios en la descripción."
+      }
+    }
+  ]
+}

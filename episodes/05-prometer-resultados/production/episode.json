@@ -1,0 +1,48 @@
+{
+  "title": "Prometer resultados",
+  "question": "¿Se puede bajar la fiebre por ley?",
+  "script": "script/02-guion-v2.md",
+  "ledger": "research/01-source-ledger.md",
+  "pronunciation": [
+    ["CDC", "ce-de-ce"],
+    ["CFPB", "ce-efe-pe-be"],
+    ["CNMC", "ce-ene-eme-ce"],
+    ["AIReF", "airef"],
+    ["OCDE", "o-ce-de-e"],
+    ["INDEC", "indec"],
+    ["SMI", "ese-eme-i"],
+    ["Wells Fargo", "Wels Fargo"]
+  ],
+  "intro": {
+    "kicker": "Prometer resultados",
+    "title": "¿Se puede bajar la fiebre por ley?",
+    "premise": "Prometer un número no es lo mismo que prometer lo que lo mueve.",
+    "facts": [
+      {"label": "Casos", "value": "Peso, examen, un banco, urgencias, alquiler, salario mínimo, la luz"},
+      {"label": "Cada caso", "value": "Con el que lo complica al lado"},
+      {"label": "Partidos", "value": "Ninguno"},
+      {"label": "Idea", "value": "Hipótesis, no conclusión"}
+    ]
+  },
+  "outro": {
+    "title": "Gracias por mirar hasta el final.",
+    "question": "¿Esto depende de quien lo promete?\nY si no, ¿qué va a hacer para conseguirlo?",
+    "prompt": "Fuentes y estudios en la descripción."
+  },
+  "youtube": {
+    "title": "¿Se puede bajar la fiebre por ley? Precios, salarios y promesas",
+    "alternatives": [
+      "¿Se puede bajar la fiebre por ley?",
+      "Control de precios: ¿se puede bajar la fiebre por ley?"
+    ],
+    "description": [
+      "Prometer un resultado (bajar diez kilos, sacar un nueve, que el alquiler no suba) no es lo mismo que prometer las acciones que lo producen. Cuando se fuerza el número sin cambiar lo que lo mueve, el problema suele escaparse por otro sitio. Pero a veces fijar el número funciona, y el vídeo enseña cuándo.",
+      "Casos: la báscula, el examen, Wells Fargo, el objetivo de las cuatro horas en las urgencias inglesas, Argentina y su índice de precios, los topes al alquiler (San Francisco y Cataluña), el salario mínimo (España 2019 y Alemania 2015) y la excepción ibérica. Sin nombres de partidos."
+    ],
+    "tags": ["control de precios", "salario mínimo", "topes al alquiler", "ley de Goodhart", "promesas electorales", "economía", "España", "No es tan sencillo"],
+    "hashtags": ["#NoEsTanSencillo"],
+    "language": "español (España)",
+    "category": "Educación",
+    "ledgerUrl": null
+  }
+}

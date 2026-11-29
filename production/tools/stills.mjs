@@ -23,7 +23,7 @@ export async function stills(id, {every = 4, at, from = 0, to, scale = 0.5, out,
   try {
     await server.listen();
     const {port} = server.httpServer.address();
-    browser = await chromium.launch({headless: true});
+    browser = await chromium.launch({headless: true, executablePath: process.env.CHROMIUM_PATH || undefined});
     const page = await browser.newPage();
     const errors = [];
     page.on('pageerror', e => { errors.push(e.message); console.error('Browser error:', e.message); });

@@ -6,7 +6,7 @@
 - **Atlanta pasa a [P]** (comunicado del gobernador de Georgia, 5/7/2011): 44 de las 56 escuelas examinadas, 178 profesores y directores, 82 lo confesaron. Las condenas de 2015 siguen en [S].
 - **Efecto test pasa a [P]** (Roediger y Karpicke, 2006, experimento 2): entra con cifras. Ayuda al argumento: a los cinco minutos gana releer; a la semana, examinarse. Medir pronto engaña.
 - **Redacción corregida** donde la v1 pedía comprobarla: urgencias es un documento de trabajo; el coste neto de la excepción ibérica es solo para los primeros cien días; Hall y Kahan habla de peso recuperado, no de personas.
-- **Sigue con ⚠:** el SMI frente al salario mediano de España (F7k). Hay una frase alternativa que no necesita la cifra.
+- **Sin ⚠ en la narración, para poder grabar:** las condenas de Atlanta (sin verificar) salen; el SMI frente a la mediana de España (F7k, sin verificar) se sustituye por una frase que no necesita la cifra.
 
  Las cifras salen del [registro de fuentes](../research/01-source-ledger.md); las que siguen en [S] llevan **⚠** y no se graban sin comprobar.
 
@@ -70,7 +70,7 @@
 
 **PANTALLA:** un aula vacía, hojas de respuestas y una goma de borrar. Rótulo: «Atlanta, pruebas de 2009. Informe del Estado de Georgia, 2011».
 
-> A escala, pasa con los profesores. En Atlanta, cuando los resultados de los alumnos decidían el futuro de escuelas y profesores, una investigación del Estado encontró trampas en 44 de las 56 escuelas que examinó: había profesores que corregían las respuestas de sus alumnos. Señaló a 178 profesores y directores, y 82 lo confesaron. ⚠ Once fueron condenados en 2015.
+> A escala, pasa con los profesores. En Atlanta, cuando los resultados de los alumnos decidían el futuro de escuelas y profesores, una investigación del Estado encontró trampas en 44 de las 56 escuelas que examinó: había profesores que corregían las respuestas de sus alumnos. Señaló a 178 profesores y directores, y 82 lo confesaron.
 
 **PANTALLA:** dos barras por grupo, a los cinco minutos y a la semana. «Releer cuatro veces»: 83% → 40%. «Leer una vez y examinarse tres»: 71% → 61%. Rótulo: «Roediger y Karpicke, 2006, experimento 2».
 
@@ -148,11 +148,11 @@
 
 > El contraejemplo más interesante es Alemania, que creó su salario mínimo en 2015. Los salarios subieron y el empleo apenas se movió. Y pasó algo más: muchos trabajadores se fueron a empresas más productivas, lo que explica hasta un 17% de la subida de sueldos. Fijar el número movió también la causa. Aun así, otro estudio estima unos 140.000 empleos menos, sobre todo minijobs.
 
-**PANTALLA:** una escala de 37% a 59% sobre una barra, «salario mínimo / salario mediano», y un tramo vacío por encima: «sin datos». ⚠ Un marcador para España.
+**PANTALLA:** una escala de 37% a 59% sobre una barra, «salario mínimo / salario mediano», y un tramo vacío por encima: «sin datos».
 
-> ¿Qué ordena todo esto? La dosis. En Estados Unidos, los estudios más amplios han visto subidas de hasta el 59% del salario mediano sin pérdidas claras de empleo. Por encima, no es que haya peligro: es que no hay datos. ⚠ España está cerca de ese borde.
+> ¿Qué ordena todo esto? La dosis. En Estados Unidos, los estudios más amplios han visto subidas de hasta el 59% del salario mediano sin pérdidas claras de empleo. Por encima, no es que haya peligro: es que no hay datos. Y cuanto más se acerca un país a ese borde, menos sirven los estudios de otros para saber qué pasará.
 
-**Alternativa sin la cifra de España** (si F7k no se cierra antes de grabar): «Por encima, no es que haya peligro: es que no hay datos. Y cuanto más se acerca un país a ese borde, menos sirven los estudios de otros para saber qué pasará».
+**Nota:** si F7k (SMI frente a la mediana en España) se verifica, se puede volver a la frase de la v1: «España está cerca de ese borde», con la cifra y su base en pantalla.
 
 **PANTALLA:** dos barras: productividad por hora. España, 89% de la zona euro. Rótulo: «Eurostat, 2025».
 
