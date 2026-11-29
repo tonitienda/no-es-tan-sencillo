@@ -38,7 +38,7 @@
 >
 > No es mala fe: un resultado se entiende, se ve y se recuerda. Una acción suena a letra pequeña. Pero cuando lo que se promete es el número, pasa algo curioso.
 
-**PANTALLA:** título. «¿Se puede bajar la fiebre por ley?» y, debajo, NO ES TAN SENCILLO.
+**PANTALLA:** título. «¿Se puede bajar la fiebre por ley?» y, debajo, NO ES TAN SENCILLO. (Título de YouTube, decidido el 29 de noviembre: «¿Se puede bajar la fiebre por ley? Precios, salarios y promesas»; en pantalla basta el gancho.)
 
 ## 2. La báscula (0:55)
 

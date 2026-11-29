@@ -34,6 +34,9 @@
 ## Decidido (27 de noviembre)
 12. **El tema es qué se promete, no el alquiler.** Promesas de resultados (efectos que no están directamente en la mano de quien promete) frente a promesas de acciones (que sí lo están y que se espera que causen esos efectos). El alquiler y el SMI son ejemplos con el mismo peso que el peso o el examen; ninguno es el tema. El guion v1 se ordena así: concepto con ejemplos personales, Goodhart, la política (fijar el número por ley), dos ejemplos cortos, cuándo funciona, el espejo y el cierre.
 
+## Decidido (29 de noviembre)
+13. **Título: «¿Se puede bajar la fiebre por ley? Precios, salarios y promesas».** El gancho va primero; «precios, salarios y promesas» añade términos de búsqueda sin encerrar el tema en los precios.
+
 ## Decisiones pendientes para el autor
 1. **Título.** Al autor le gusta «¿Se puede bajar la fiebre por ley?», pero duda de que se busque. Opciones para añadir un término de búsqueda sin perder el gancho:
    - «Control de precios: ¿se puede bajar la fiebre por ley?»
