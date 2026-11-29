@@ -20,15 +20,15 @@ Casos: la báscula, el examen, Wells Fargo, el objetivo de las cuatro horas en l
 
 CAPÍTULOS
 0:00 Dos promesas
-1:13 La báscula
-2:15 El examen
-3:17 Cuando el número se convierte en objetivo
-4:21 Termómetro y termostato
-5:21 Fijar un precio: el alquiler
-6:26 Fijar un salario: el salario mínimo
-8:22 Cuándo fijar el número funciona
-9:12 El espejo
-9:37 Cierre: volver a la báscula
+1:25 La báscula
+2:38 El examen
+3:52 Cuando el número se convierte en objetivo
+5:07 Termómetro y termostato
+6:18 Fijar un precio: el alquiler
+7:35 Fijar un salario: el salario mínimo
+9:43 Cuándo fijar el número funciona
+10:40 El espejo
+11:09 Cierre: volver a la báscula
 
 FUENTES
 [C] cálculo nuestro · [S] citado por terceros, sin leer aún el original
@@ -53,7 +53,7 @@ La narración usa una voz sintética generada con ElevenLabs a partir de nuestro
 #NoEsTanSencillo
 ```
 
-2207 / 5000 caracteres.
+2209 / 5000 caracteres.
 
 ## Etiquetas
 
@@ -61,8 +61,8 @@ control de precios, salario mínimo, topes al alquiler, ley de Goodhart, promesa
 
 ## Notas de subida
 
-- Duración: 10:21 (621.633 s). Idioma: español (España). Categoría: Educación.
-- Pantalla final: de 10:01 a 10:21 (20.0 s). Coloca dos vídeos y el botón de suscripción sobre los paneles; ver production/templates/end-screen-guides.svg.
+- Duración: 12:00 (720.317 s). Idioma: español (España). Categoría: Educación.
+- Pantalla final: de 11:40 a 12:00 (20.0 s). Coloca dos vídeos y el botón de suscripción sobre los paneles; ver production/templates/end-screen-guides.svg.
 - Marca «contenido alterado o sintético» si YouTube lo pide para voz generada; revisa la política vigente al subir.
 - Exportación: production/output/05-prometer-resultados.mp4 (3840x2160, 60 fps, comprobada).
 - Narración: 39 clips; fuentes citadas: 13.
