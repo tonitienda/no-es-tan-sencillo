@@ -70,11 +70,14 @@ function placeholderClip(text, wav) {
       toWav(tmp, wav);
       return `say:${voice}`;
     }
-    // Linux: espeak-ng's Spanish voice. Robotic, but intelligible for review.
+    // Linux: espeak-ng speaking through an MBROLA Spanish diphone voice when one is
+    // installed (apt install mbrola mbrola-es2): far more natural than espeak's own
+    // formant voice. PLACEHOLDER_VOICE overrides it (e.g. mb-es1, or es for plain espeak).
     if (hasEspeak()) {
-      command('espeak-ng', ['-v', 'es', '-s', '165', '-w', tmp + '.wav', text]);
+      const v = process.env.PLACEHOLDER_VOICE ?? (existsSync('/usr/share/mbrola/es2') ? 'mb-es2' : 'es');
+      command('espeak-ng', ['-v', v, '-s', v.startsWith('mb-') ? '155' : '165', '-w', tmp + '.wav', text]);
       try { toWav(tmp + '.wav', wav); } finally { rmSync(tmp + '.wav', {force: true}); }
-      return 'espeak-ng:es';
+      return `espeak-ng:${v}`;
     }
     const duration = Math.max(1, text.length / CHARS_PER_SECOND).toFixed(3);
     // A quiet pulsing tone at syllable rate: audible in review, obviously not a voice.
